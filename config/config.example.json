@@ -1,0 +1,7 @@
+{
+  "kafka_bootstrap": "localhost:9092",
+  "kafka_topic": "business.livraisons",
+  "kafka_group": "ba-lake-v1",
+  "delay_seconds": 0.05,
+  "batch_seconds": 5
+}
